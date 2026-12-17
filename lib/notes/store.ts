@@ -7,6 +7,7 @@ import { IndexeddbPersistence, clearDocument } from 'y-indexeddb';
  * returned by openNote(); the editor itself does not need to change.
  */
 
+// These names hold people's saved notes. Renaming them would lose those notes.
 const INDEX_DB = 'lyla-notes-index';
 const noteDb = (id: string) => `lyla-note-${id}`;
 
@@ -60,7 +61,7 @@ export function deriveTitle(markdown: string): string {
   return title.slice(0, 80) || 'Untitled';
 }
 
-export const WELCOME_NOTE = `# Welcome to Notes
+export const WELCOME_NOTE = `# Welcome to RTnotes
 
 Markdown that **renders as you type**. Click into any *formatted* text to see its syntax.
 

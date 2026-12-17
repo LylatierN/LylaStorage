@@ -54,7 +54,7 @@ export default function NotesApp() {
         const flags = indexFlags(index.doc);
         if (!flags.get('welcomed')) {
           flags.set('welcomed', true);
-          setWelcomeId(addNote('Welcome to Notes'));
+          setWelcomeId(addNote('Welcome to RTnotes'));
         } else {
           const all = listNotes(index.doc);
           const last = localStorage.getItem(LAST_OPEN_KEY);
@@ -114,7 +114,7 @@ export default function NotesApp() {
     <>
       <aside className="flex flex-col shrink-0 max-h-44 md:max-h-none md:w-60 border-b md:border-b-0 md:border-r border-[var(--border)] bg-[var(--surface)]">
         <div className="flex items-center justify-between px-4 py-3">
-          <h1 className="text-sm font-semibold">Notes</h1>
+          <h2 className="text-sm font-semibold">Your notes</h2>
           <button type="button" className={buttonClass} onClick={() => addNote('Untitled')}>
             New note
           </button>

@@ -1,6 +1,6 @@
 # LylaStorage
 
-Personal portfolio and small tools. Next.js 16 (App Router), React 19, TypeScript, Tailwind 4. Deployed on Vercel. `@/` maps to the repo root.
+Personal site of small projects, in the spirit of neal.fun: an illustrated card for each project on the home page, and each project full screen with its own look. Next.js 16 (App Router), React 19, TypeScript, Tailwind 4. Deployed on Vercel. `@/` maps to the repo root.
 
 Use this file to go straight to the right place instead of searching the repo. Update it when you add a route or move files.
 
@@ -10,26 +10,26 @@ Use this file to go straight to the right place instead of searching the repo. U
 npm run dev            # http://localhost:3000
 npm run build
 npx tsc --noEmit       # errors only under .next/types are stale output; a build regenerates it
-npx eslint app lib
+npx eslint app lib components
 ```
 
 There are no automated tests. Check changes with the commands above and in the browser.
 
 ## Where things are
 
-Routes in `app/(main)/` share the nav and footer from its `layout.tsx`. `app/openhouse/` is full screen and sits outside that group.
+Each project is a folder in `app/` with its own `layout.tsx`. Only `/resume` and `/contact` are in `app/(main)/`, which adds the shared nav and footer.
 
 | Route | Start at | Other files |
 |---|---|---|
-| `/` | `app/(main)/page.tsx` | The `projects` array at the top drives the cards |
-| `/notes` | `app/(main)/notes/NotesApp.tsx` | See Notes below |
-| `/qrmaker` | `app/(main)/qrmaker/page.tsx` | See QR Maker below |
+| `/` | `app/page.tsx` | `projects` array at the top; card pictures in `app/_home/art.tsx`, colours in `app/_home/home.css` |
+| `/rtnotes` | `app/rtnotes/NotesApp.tsx` | See RTnotes below. `/notes` redirects here (`next.config.ts`) |
+| `/qrmaker` | `app/qrmaker/page.tsx` | See QR Maker below |
 | `/resume` | `app/(main)/resume/page.tsx` | `lib/resume.ts` reads the content from `resumeData/` |
 | `/contact` | `app/(main)/contact/page.tsx` | |
 | `/openhouse` | `app/openhouse/page.tsx` | See Open House below |
 | `/openhouse/remote` | `app/openhouse/remote/page.tsx` | `lib/pusher.ts`, `app/api/pusher/route.ts` |
 
-### QR Maker (`app/(main)/qrmaker/`)
+### QR Maker (`app/qrmaker/`)
 
 `page.tsx` holds all state and generates the code. The rest is split by what you want to change:
 
@@ -42,11 +42,11 @@ Routes in `app/(main)/` share the nav and footer from its `layout.tsx`. `app/ope
 | How the code is drawn, PNG/SVG export | `render.ts` (canvas and SVG are separate functions: change both) |
 | Hex parsing, contrast warning | `color.ts` |
 
-### Notes
+### RTnotes
 
-UI is in `app/(main)/notes/`, editor logic in `lib/notes/`. It is browser-only: `NotesLoader.tsx` turns off server rendering.
+UI is in `app/rtnotes/`, editor logic in `lib/notes/`. It is browser-only: `NotesLoader.tsx` turns off server rendering.
 
-- `store.ts`: storage. Each note is its own Yjs doc in its own IndexedDB database, plus one index doc.
+- `store.ts`: storage. Do not rename its databases: people's saved notes would be lost. Each note is its own Yjs doc in its own IndexedDB database, plus one index doc.
 - `editorSetup.ts`: CodeMirror extensions and shortcuts.
 - `livePreview.ts`: hides markdown syntax until the cursor touches it.
 - `Editor.tsx`: mounts one note. `NotesApp.tsx`: note list and actions.
@@ -66,13 +66,14 @@ Text edits need no code. `meta.json` has the header, skills and languages. Each 
 
 ## Conventions
 
-- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. Open House has its own palette.
+- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. A project recolours itself by overriding them in a theme class (`.theme-rtnotes`, `.theme-qrmaker`), along with `--bar` and `--bar-ink` for its header. Open House has its own palette.
+- `components/ProjectBar.tsx` is the header for a project: Home, title, Contact me. `font-display` (Mitr, Latin and Thai) is for titles.
 - Keep pure logic out of components, in a `.ts` file beside the page or in `lib/`.
 - Import heavy browser libraries on demand, as QR Maker does with `qrcode-generator`.
-- `cacheComponents` is on in `next.config.ts`. Calling `new Date()` while rendering a server component breaks the build, so use a module-level constant, as `app/(main)/layout.tsx` does.
+- `cacheComponents` is on in `next.config.ts`. Calling `new Date()` while rendering a server component breaks the build, so use a module-level constant, as `components/Footer.tsx` does.
 
 ## Adding a project
 
-1. Create `app/(main)/<slug>/page.tsx`.
-2. Add a card to `projects` in `app/(main)/page.tsx`.
+1. Create `app/<slug>/` with `page.tsx`, a `layout.tsx` (metadata, theme class, `ProjectBar`) and an `icon.svg`. Copy `app/qrmaker/` for the pattern.
+2. Draw its picture in `app/_home/art.tsx`, add its colours to `app/_home/home.css`, and add it to `projects` in `app/page.tsx`.
 3. Add it to the route table above and to `README.md`.

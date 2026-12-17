@@ -1,9 +1,17 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 /** Waiting screen with the CPE and SKE QR codes. Click anywhere to start. */
 export default function IdleScreen({ onStart }: { onStart: () => void }) {
   return (
     <div className="relative w-screen h-screen overflow-hidden bg-gradient-to-br from-indigo-900 via-purple-900 to-blue-900 flex items-center justify-center" onClick={onStart}>
+      <Link
+        href="/"
+        onClick={(e) => e.stopPropagation()}
+        className="absolute top-4 left-4 z-20 p-2 text-sm font-medium text-white/80 hover:text-white hover:underline underline-offset-4"
+      >
+        ← Home
+      </Link>
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-purple-800/30 via-transparent to-transparent" />
       <div className="absolute top-20 left-20 w-20 h-20 border-4 border-amber-300/30 rounded-lg animate-float" />
       <div className="absolute top-40 right-32 w-16 h-16 border-4 border-blue-300/30 rounded-full animate-float-reverse" style={{ animationDelay: '1s' }} />

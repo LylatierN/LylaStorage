@@ -14,7 +14,7 @@ function ColorField({ value, onChange }: { value: string; onChange: (hex: string
         type="text"
         value={draft?.value === value ? draft.text : value}
         maxLength={7}
-        className="flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 py-1 text-sm font-mono focus:outline-none focus:border-[var(--foreground)]"
+        className="flex-1 min-w-0 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 py-1 text-sm font-mono focus:outline-none focus:border-[var(--foreground)]"
         onChange={(e) => {
           const hex = parseHex(e.target.value);
           setDraft({ text: e.target.value, value: hex ?? value });
@@ -41,7 +41,7 @@ export default function SettingsPanel({ settings: s, onChange }: Props) {
 
   return (
     <>
-      <details className="border border-[var(--border)] rounded-lg" open>
+      <details className="bg-[var(--surface)] border border-[var(--border)] rounded-lg" open>
         <summary className="px-4 py-3 text-sm font-medium cursor-pointer select-none">Options</summary>
         <div className="px-4 pb-4 space-y-4">
           <div>
@@ -64,16 +64,16 @@ export default function SettingsPanel({ settings: s, onChange }: Props) {
         </div>
       </details>
 
-      <details className="border border-[var(--border)] rounded-lg" open>
+      <details className="bg-[var(--surface)] border border-[var(--border)] rounded-lg" open>
         <summary className="px-4 py-3 text-sm font-medium cursor-pointer select-none">Colors</summary>
         <div className="px-4 pb-4 space-y-4">
           <div className="flex items-center gap-3">
-            <div className="flex-1">
+            <div className="flex-1 min-w-0">
               <label className="block text-xs text-[var(--muted)] mb-1">Foreground</label>
               <ColorField key={revision} value={s.fgColor} onChange={(fgColor) => onChange({ fgColor })} />
             </div>
             <button onClick={() => replaceColors({ fgColor: s.bgColor, bgColor: s.fgColor })} className="text-[var(--muted)] hover:text-[var(--foreground)] transition-colors px-2 mt-4" title="Swap colors">⇄</button>
-            <div className="flex-1">
+            <div className="flex-1 min-w-0">
               <label className="block text-xs text-[var(--muted)] mb-1">Background</label>
               <ColorField key={revision} value={s.bgColor} onChange={(bgColor) => onChange({ bgColor })} />
             </div>

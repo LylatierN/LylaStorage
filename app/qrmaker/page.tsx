@@ -123,7 +123,7 @@ export default function QRMaker() {
     'flex-1 py-2 px-3 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-sm font-medium disabled:opacity-30 hover:border-[var(--foreground)] transition-colors';
 
   return (
-    <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
+    <div>
       <main className="max-w-5xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-2 gap-6">
         <section className="space-y-5">
           <ContentPanel

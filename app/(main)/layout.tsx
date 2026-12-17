@@ -1,12 +1,5 @@
 import Link from "next/link";
-
-const YEAR = new Date().getFullYear();
-const LAST_UPDATED = new Date().toLocaleDateString("en-US", {
-  year: "numeric",
-  month: "long",
-  day: "numeric",
-  timeZone: "UTC",
-});
+import Footer from "@/components/Footer";
 
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -30,12 +23,9 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
         </div>
       </nav>
       {children}
-      <footer className="border-t border-[var(--border)] py-6 mt-8">
-        <div className="max-w-3xl mx-auto px-6 text-center text-xs text-[var(--muted)]">
-          <p>© {YEAR} Lylatier · Thanks for visiting</p>
-          <p className="mt-1 opacity-60">Last updated: {LAST_UPDATED}</p>
-        </div>
-      </footer>
+      <div className="border-t border-[var(--border)] mt-8">
+        <Footer />
+      </div>
     </>
   );
 }

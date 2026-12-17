@@ -1,14 +1,14 @@
 # LylaStorage
 
-A personal portfolio site built with Next.js, showcasing small projects by [LylatierN](https://github.com/LylatierN).
+A site of small projects, each full screen with its own look, by [LylatierN](https://github.com/LylatierN).
 
 ## Projects
 
 ### QR Maker
 Generate QR codes for URLs, plain text, Wi-Fi, email, phone numbers, and SMS. Customize colors (including separate eye-module color), error correction level, and size. Download as PNG or SVG, or copy to clipboard.
 
-### Notes
-A markdown editor with Obsidian-style live preview at `/notes`: syntax is hidden until the cursor touches it. Notes are stored in the browser with Yjs and IndexedDB, and export as `.md` files. Built on CodeMirror 6.
+### RTnotes
+A markdown editor with Obsidian-style live preview at `/rtnotes`: syntax is hidden until the cursor touches it. Notes are stored in the browser with Yjs and IndexedDB, and export as `.md` files. Built on CodeMirror 6.
 
 ### KU Engineering Open House 2025
 Fullscreen slide presentation for the KU Faculty of Engineering Open House 2025. Covers CPE and SKE programs.
