@@ -1,0 +1,81 @@
+.note-editor {
+  --note-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --note-link: #2563eb;
+  --note-keyword: #a626a4;
+  --note-string: #3d7a32;
+  --note-number: #a35200;
+  --note-name: #2f62c9;
+}
+@media (prefers-color-scheme: dark) {
+  .note-editor {
+    --note-link: #7cabff;
+    --note-keyword: #d79be8;
+    --note-string: #a3cf8e;
+    --note-number: #e0a872;
+    --note-name: #8db8f7;
+  }
+}
+
+.note-editor .cm-editor { height: 100%; font-size: 16px; }
+.note-editor .cm-editor.cm-focused { outline: none; }
+.note-editor .cm-scroller { font-family: inherit; line-height: 1.7; overflow: auto; overscroll-behavior: contain; }
+.note-editor .cm-content {
+  width: 100%;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 40vh;
+  caret-color: var(--foreground);
+}
+.note-editor .cm-line { padding: 0; }
+.note-editor .cm-placeholder { color: var(--muted); }
+
+.note-editor .cm-md-h { line-height: 1.3; padding-top: 0.6em; padding-bottom: 0.2em; }
+.note-editor .cm-md-h1 { font-size: 1.9em; }
+.note-editor .cm-md-h2 { font-size: 1.5em; }
+.note-editor .cm-md-h3 { font-size: 1.25em; }
+.note-editor .cm-md-h4 { font-size: 1.1em; }
+
+.note-editor .cm-md-link {
+  color: var(--note-link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.note-editor .cm-md-code {
+  font-size: 0.9em;
+  padding: 0.12em 0.3em;
+  border-radius: 4px;
+  background: var(--border);
+}
+.note-editor .cm-md-fence {
+  font-family: var(--note-mono);
+  font-size: 0.875em;
+  padding: 0 1em;
+  background: var(--surface);
+}
+.note-editor .cm-md-fence-first { padding-top: 0.5em; border-radius: 8px 8px 0 0; }
+.note-editor .cm-md-fence-last { padding-bottom: 0.5em; border-radius: 0 0 8px 8px; }
+.note-editor .cm-md-fence-first.cm-md-fence-last { border-radius: 8px; }
+.note-editor .cm-md-quote {
+  padding-left: 1em;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+}
+
+.note-editor .cm-md-bullet { display: inline-block; min-width: 0.6em; color: var(--muted); }
+.note-editor .cm-md-checkbox {
+  width: 1em;
+  height: 1em;
+  margin: 0 0.15em 0 0;
+  vertical-align: -0.12em;
+  accent-color: var(--note-link);
+  cursor: pointer;
+}
+.note-editor .cm-md-done { color: var(--muted); text-decoration: line-through; }
+.note-editor .cm-md-rule {
+  display: inline-block;
+  width: 100%;
+  vertical-align: middle;
+  border-top: 1px solid var(--muted);
+  opacity: 0.5;
+}
+.note-editor .cm-md-image { display: inline-block; max-width: 100%; border-radius: 8px; }

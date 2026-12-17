@@ -2,6 +2,13 @@ import Link from "next/link";
 
 const projects = [
   {
+    slug: "notes",
+    title: "Notes",
+    description:
+      "A markdown editor that renders as you type. Notes are saved in your browser and export as .md files.",
+    tags: ["Tool", "Editor"],
+  },
+  {
     slug: "qrmaker",
     title: "QR Maker",
     description:
