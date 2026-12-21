@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Mitr } from "next/font/google";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -7,6 +8,7 @@ const inter = Inter({ subsets: ["latin"] });
 const mitr = Mitr({ subsets: ["latin", "thai"], weight: ["500", "600"], variable: "--font-mitr" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Lylatier",
   description: "Portfolio of small projects by Lylatier",
 };

@@ -59,6 +59,7 @@ Shows KU's yearly undergraduate calendar. The years everyone sees are `calendarD
 - `parse.ts`: text and lines to events (cells, dates, and who each is for: ID prefixes, campus, staff). After changing it, run the script on each year's PDF again. `types.ts`: the event shape.
 - `calendar.ts`: date helpers, filtering by program, year, campus and staff, colours, storage.
 - `MonthGrid.tsx`, `EventList.tsx`: markup only. `CalendarApp.tsx`: state and controls.
+- `KeyDates.tsx`: Thai term dates for search engines, server-rendered. `page.tsx`: Thai title and description, using the newest year.
 
 ### RTnotes
 
@@ -95,4 +96,4 @@ Text edits need no code. `meta.json` has the header, skills and languages. Each 
 
 1. Create `app/<slug>/` with `page.tsx`, a `layout.tsx` (metadata, theme class, `ProjectBar`) and an `icon.svg`. Copy `app/qrmaker/` for the pattern.
 2. Draw its picture in `app/_home/art.tsx`, add its colours to `app/_home/home.css`, and add it to `projects` in `app/page.tsx`.
-3. Add it to the route table above and to `README.md`.
+3. Add it to the route table above, to `README.md`, and to `PATHS` in `app/sitemap.ts`.

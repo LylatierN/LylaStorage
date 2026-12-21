@@ -47,9 +47,10 @@ export default function CalendarApp({ shared }: { shared: AcademicCalendar[] }) 
     setSelected(null);
   };
 
-  if (!state) return null;
+  // Holds the space until the saved choices are read, so what follows does not jump.
+  if (!state) return <div className="min-h-dvh" />;
   const calendar = shared.find((c) => c.year === year);
-  if (!calendar) return <main className="px-4 py-16 text-center text-[var(--muted)]">No calendar has been added yet.</main>;
+  if (!calendar) return <p className="px-4 py-16 text-center text-[var(--muted)]">No calendar has been added yet.</p>;
 
   const years = studyYears(calendar);
   const studyYear = Math.min(years.count, Math.max(1, (calendar.year % 100) - (state.code ?? codeFor(calendar, 1)) + 1));
@@ -66,7 +67,7 @@ export default function CalendarApp({ shared }: { shared: AcademicCalendar[] }) 
   };
 
   return (
-    <main className="mx-auto max-w-7xl space-y-5 px-4 py-8">
+    <div className="mx-auto max-w-7xl space-y-5 px-4 py-8">
       <div className="flex flex-wrap items-end gap-3">
         <label className="w-full text-sm text-[var(--muted)] sm:w-36">
           Academic year
@@ -141,6 +142,6 @@ export default function CalendarApp({ shared }: { shared: AcademicCalendar[] }) 
           )}
         </div>
       </div>
-    </main>
+    </div>
   );
 }

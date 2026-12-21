@@ -36,7 +36,7 @@ const projects = [
   {
     slug: "kucalendar",
     title: "KU Calendar",
-    description: "Turn KU's academic calendar PDF into dates for your program and year.",
+    description: "KU's academic calendar for your program, year and campus.",
     look: "calendar",
     Art: CalendarArt,
   },
