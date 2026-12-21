@@ -47,7 +47,7 @@ Each project is a folder in `app/` with its own `layout.tsx`. Only `/resume` and
 
 - `schedule.ts`: days and colours, time slots, validation, overlap lanes, the `.txt` format, storage (localStorage key `mytable_classes`).
 - `Timetable.tsx` draws the week on the page and `render.ts` draws it again for the PNG: change both.
-- `ClassForm.tsx`: the add form. `page.tsx`: state, files, class list.
+- `ClassForm.tsx`: the form for adding and editing. `page.tsx`: state, files, class list.
 
 ### RTnotes
 

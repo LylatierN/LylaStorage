@@ -3,7 +3,7 @@ import { DAYS, FIRST_HOUR, HOURS, layoutDay, SLOTS, type ClassItem } from './sch
 const LANE_HEIGHT = 80;
 
 /** The week grid. render.ts draws the same thing for the saved image: change both. */
-export default function Timetable({ classes }: { classes: ClassItem[] }) {
+export default function Timetable({ classes, onSelect }: { classes: ClassItem[]; onSelect: (id: number) => void }) {
   return (
     <div className="min-w-[1000px] border-r border-[var(--border)] text-[11px]">
       <div className="flex font-bold border-b border-[var(--border)]">
@@ -34,15 +34,16 @@ export default function Timetable({ classes }: { classes: ClassItem[] }) {
                     height: LANE_HEIGHT,
                   }}
                 >
-                  <div
-                    className="h-full overflow-hidden rounded-md px-2 py-1.5 leading-4 text-black"
+                  <button
+                    onClick={() => onSelect(item.id)}
+                    className="flex h-full w-full cursor-pointer flex-col overflow-hidden rounded-md px-2 py-1.5 text-left leading-4 text-black hover:brightness-110 focus-visible:outline-2 focus-visible:outline-white"
                     style={{ background: color }}
-                    title={`${item.name}, ${item.start}–${item.end}${item.place ? `, ${item.place}` : ''}`}
+                    title={`Edit ${item.name}, ${item.start}–${item.end}${item.place ? `, ${item.place}` : ''}`}
                   >
-                    <p className="truncate">{item.start} – {item.end}</p>
-                    <p className="font-bold line-clamp-2 break-words">{item.name}</p>
-                    <p className="truncate text-black/70">{item.place}</p>
-                  </div>
+                    <span className="w-full truncate">{item.start} – {item.end}</span>
+                    <span className="w-full shrink-0 font-bold line-clamp-2 break-words">{item.name}</span>
+                    <span className="w-full truncate text-black/70">{item.place}</span>
+                  </button>
                 </div>
               ))}
             </div>

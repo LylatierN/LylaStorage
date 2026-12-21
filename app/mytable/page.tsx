@@ -22,6 +22,9 @@ export default function MyTable() {
   // An opened file waiting for the user to choose replace or add.
   const [pending, setPending] = useState<ClassInput[] | null>(null);
   const [error, setError] = useState('');
+  const [editingId, setEditingId] = useState<number | null>(null);
+  // Undefined again if the class is deleted or replaced while it is being edited.
+  const editing = classes.find((c) => c.id === editingId);
 
   // Restored after mount, not in useState, so the server and first client render match.
   useEffect(() => {
@@ -35,6 +38,12 @@ export default function MyTable() {
     setPending(null);
     setError('');
   };
+
+  function submitClass(item: ClassInput) {
+    if (editing) update(classes.map((c) => (c.id === editing.id ? { ...item, id: c.id } : c)));
+    else update([...classes, ...withIds([item])]);
+    setEditingId(null);
+  }
 
   async function openFile(e: ChangeEvent<HTMLInputElement>) {
     const input = e.target;
@@ -84,10 +93,10 @@ export default function MyTable() {
       )}
 
       <div className="overflow-x-auto rounded-xl bg-[var(--surface)] p-4">
-        <Timetable classes={classes} />
+        <Timetable classes={classes} onSelect={setEditingId} />
       </div>
 
-      <ClassForm onAdd={(item) => update([...classes, ...withIds([item])])} />
+      <ClassForm key={editing?.id ?? 'new'} editing={editing} onSubmit={submitClass} onCancel={() => setEditingId(null)} />
 
       <section className="rounded-xl bg-[var(--surface)] p-4">
         <div className="flex items-center justify-between gap-4 mb-3">
@@ -103,8 +112,11 @@ export default function MyTable() {
             {classes.map((c) => (
               <li key={c.id} className="flex items-center gap-3 py-2 text-sm">
                 <span className="w-12 shrink-0 rounded py-0.5 text-center text-xs font-bold text-black" style={{ background: DAYS.find((d) => d.id === c.day)?.color }}>{c.day}</span>
-                <span className="min-w-0 flex-1 truncate font-medium">{c.name}</span>
-                <span className="shrink-0 text-[var(--muted)]">{c.start} – {c.end}</span>
+                <div className="min-w-0 flex-1 sm:flex sm:gap-3">
+                  <p className="truncate font-medium sm:flex-1">{c.name}</p>
+                  <p className="shrink-0 text-[var(--muted)]">{c.start} – {c.end}</p>
+                </div>
+                <button className="shrink-0 px-2 py-1 hover:underline underline-offset-4" aria-label={`Edit ${c.name}`} onClick={() => setEditingId(c.id)}>Edit</button>
                 <button className="shrink-0 px-2 py-1 text-red-300 hover:underline underline-offset-4" aria-label={`Delete ${c.name}`} onClick={() => update(classes.filter((x) => x.id !== c.id))}>Delete</button>
               </li>
             ))}
