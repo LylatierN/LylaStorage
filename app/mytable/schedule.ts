@@ -38,13 +38,30 @@ export function timeToSlot(time: string): number {
 /** Minutes the time pickers step by. */
 export const MINUTE_STEP = 5;
 
+const LAST_TIME = 24 * 60 - MINUTE_STEP;
+
+/** Minutes since midnight; NaN if it isn't a time. */
+function toMinutes(time: string): number {
+  const m = /^(\d{1,2}):([0-5]\d)$/.exec(time);
+  return m ? Number(m[1]) * 60 + Number(m[2]) : NaN;
+}
+
+const fromMinutes = (total: number) =>
+  [Math.floor(total / 60), total % 60].map((n) => String(n).padStart(2, '0')).join(':');
+
 /** Nearest time on a 5-minute step, without passing midnight. Anything that isn't a time is returned as is. */
 export function snapTime(time: string): string {
-  const m = /^(\d{1,2}):([0-5]\d)$/.exec(time);
-  if (!m) return time;
-  const total = Number(m[1]) * 60 + Number(m[2]);
-  const snapped = Math.min(Math.round(total / MINUTE_STEP) * MINUTE_STEP, 24 * 60 - MINUTE_STEP);
-  return [Math.floor(snapped / 60), snapped % 60].map((n) => String(n).padStart(2, '0')).join(':');
+  const total = toMinutes(time);
+  if (Number.isNaN(total)) return time;
+  return fromMinutes(Math.min(Math.round(total / MINUTE_STEP) * MINUTE_STEP, LAST_TIME));
+}
+
+/** `end` if it is after `start`; otherwise an hour after `start`, stopping where the table does. */
+export function endAfter(start: string, end: string): string {
+  const from = toMinutes(start);
+  if (Number.isNaN(from) || toMinutes(end) > from) return end;
+  const close = (FIRST_HOUR + HOURS) * 60;
+  return fromMinutes(Math.min(from + 60, from < close ? close : LAST_TIME));
 }
 
 /** What is wrong with a class, or null if it can go in the table. */
