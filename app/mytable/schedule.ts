@@ -35,6 +35,18 @@ export function timeToSlot(time: string): number {
   return (Number(m[1]) - FIRST_HOUR) * 2 + (Number(m[2]) >= 30 ? 1 : 0);
 }
 
+/** Minutes the time pickers step by. */
+export const MINUTE_STEP = 5;
+
+/** Nearest time on a 5-minute step, without passing midnight. Anything that isn't a time is returned as is. */
+export function snapTime(time: string): string {
+  const m = /^(\d{1,2}):([0-5]\d)$/.exec(time);
+  if (!m) return time;
+  const total = Number(m[1]) * 60 + Number(m[2]);
+  const snapped = Math.min(Math.round(total / MINUTE_STEP) * MINUTE_STEP, 24 * 60 - MINUTE_STEP);
+  return [Math.floor(snapped / 60), snapped % 60].map((n) => String(n).padStart(2, '0')).join(':');
+}
+
 /** What is wrong with a class, or null if it can go in the table. */
 export function validate(c: ClassInput): string | null {
   if (!c.name.trim()) return 'Enter a class name.';

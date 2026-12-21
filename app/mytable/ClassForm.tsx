@@ -1,11 +1,29 @@
 'use client';
 
 import { useState } from 'react';
-import { DAYS, validate, type ClassInput, type Day } from './schedule';
+import { DAYS, MINUTE_STEP, snapTime, validate, type ClassInput, type Day } from './schedule';
 
 const FIELD =
   'w-full min-w-0 rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 text-sm focus:outline-none focus:border-[var(--foreground)]';
 const LABEL = 'block text-sm font-medium space-y-1';
+
+/** `step` limits the browser's picker; typed times, and pickers that ignore it, are rounded on leaving the field. */
+function TimeField({ value, onChange }: { value: string; onChange: (time: string) => void }) {
+  return (
+    <input
+      type="time"
+      min="00:00" // steps count from here; without it, from the current value
+      step={MINUTE_STEP * 60}
+      className={FIELD}
+      value={value}
+      onChange={(e) => onChange(e.target.value)}
+      onBlur={(e) => {
+        const snapped = snapTime(e.target.value);
+        if (snapped !== value) onChange(snapped);
+      }}
+    />
+  );
+}
 
 export default function ClassForm({ onAdd }: { onAdd: (item: ClassInput) => void }) {
   const [input, setInput] = useState<ClassInput>({ name: '', place: '', day: 'MON', start: '08:00', end: '09:00' });
@@ -44,11 +62,11 @@ export default function ClassForm({ onAdd }: { onAdd: (item: ClassInput) => void
         <div className="grid grid-cols-2 gap-2">
           <label className={LABEL}>
             <span>Start</span>
-            <input type="time" className={FIELD} value={input.start} onChange={(e) => change({ start: e.target.value })} />
+            <TimeField value={input.start} onChange={(start) => change({ start })} />
           </label>
           <label className={LABEL}>
             <span>End</span>
-            <input type="time" className={FIELD} value={input.end} onChange={(e) => change({ end: e.target.value })} />
+            <TimeField value={input.end} onChange={(end) => change({ end })} />
           </label>
         </div>
         <button className="rounded-lg bg-[var(--bar)] text-[var(--bar-ink)] px-5 py-2 text-sm font-bold hover:opacity-85 transition-opacity">Add class</button>
