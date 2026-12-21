@@ -10,7 +10,8 @@ Use this file to go straight to the right place instead of searching the repo. U
 npm run dev            # http://localhost:3000
 npm run build
 npx tsc --noEmit       # errors only under .next/types are stale output; a build regenerates it
-npx eslint app lib components
+npx eslint app lib components scripts
+npm run calendar -- file.pdf   # add a KU Calendar year to the site
 ```
 
 There are no automated tests. Check changes with the commands above and in the browser.
@@ -25,6 +26,7 @@ Each project is a folder in `app/` with its own `layout.tsx`. Only `/resume` and
 | `/rtnotes` | `app/rtnotes/NotesApp.tsx` | See RTnotes below. `/notes` redirects here (`next.config.ts`) |
 | `/qrmaker` | `app/qrmaker/page.tsx` | See QR Maker below |
 | `/mytable` | `app/mytable/page.tsx` | See MyTable below |
+| `/kucalendar` | `app/kucalendar/CalendarApp.tsx` | See KU Calendar below |
 | `/resume` | `app/(main)/resume/page.tsx` | `lib/resume.ts` reads the content from `resumeData/` |
 | `/contact` | `app/(main)/contact/page.tsx` | |
 | `/openhouse` | `app/openhouse/page.tsx` | See Open House below |
@@ -48,6 +50,15 @@ Each project is a folder in `app/` with its own `layout.tsx`. Only `/resume` and
 - `schedule.ts`: days and colours, time slots, validation, overlap lanes, the `.txt` format, storage (localStorage key `mytable_classes`).
 - `Timetable.tsx` draws the week on the page and `render.ts` draws it again for the PNG: change both.
 - `ClassForm.tsx`: the form for adding and editing. `page.tsx`: state, files, class list.
+
+### KU Calendar (`app/kucalendar/`)
+
+Shows KU's yearly undergraduate calendar. The years everyone sees are `calendarData/<year>.json`, made from the PDF by `scripts/add-calendar.mts` and read at build time by `shared.ts`. The visitor's choices are kept in localStorage key `calendar_state`. `pdf.ts` and `parse.ts` are only used by the script.
+
+- `pdf.ts`: pdf.js drawing operations to visible text and table lines. Do not switch to `getTextContent`: it also returns hidden text that Excel leaves on pages 2 and up.
+- `parse.ts`: text and lines to events (cells, dates, and who each is for: ID prefixes, campus, staff). After changing it, run the script on each year's PDF again. `types.ts`: the event shape.
+- `calendar.ts`: date helpers, filtering by program, year, campus and staff, colours, storage.
+- `MonthGrid.tsx`, `EventList.tsx`: markup only. `CalendarApp.tsx`: state and controls.
 
 ### RTnotes
 
@@ -73,7 +84,7 @@ Text edits need no code. `meta.json` has the header, skills and languages. Each 
 
 ## Conventions
 
-- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. A project recolours itself by overriding them in a theme class (`.theme-rtnotes`, `.theme-qrmaker`, `.theme-mytable`), along with `--bar` and `--bar-ink` for its header. Open House has its own palette.
+- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. A project recolours itself by overriding them in a theme class (`.theme-rtnotes`, `.theme-qrmaker`, `.theme-mytable`, `.theme-calendar`), along with `--bar` and `--bar-ink` for its header. Open House has its own palette.
 - `components/ProjectBar.tsx` is the header for a project: Home, title, Contact me. `font-display` (Mitr, Latin and Thai) is for titles.
 - Keep pure logic out of components, in a `.ts` file beside the page or in `lib/`.
 - `lib/download.ts` saves a blob as a file.

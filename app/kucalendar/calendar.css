@@ -1,0 +1,14 @@
+/* One look in both light and dark mode. */
+.theme-calendar {
+  color-scheme: light;
+  accent-color: #00664f;
+  --bar: #00664f;
+  --bar-ink: #ffffff;
+  --background: #eef6f1;
+  --foreground: #10261f;
+  --muted: #50665e;
+  --border: #c9dcd2;
+  --surface: #ffffff;
+  background: var(--background);
+  color: var(--foreground);
+}

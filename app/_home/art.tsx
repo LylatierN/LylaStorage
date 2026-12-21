@@ -158,3 +158,34 @@ export function MyTableArt() {
     </svg>
   );
 }
+
+/** A wall calendar with one date circled and a term marked across it. */
+export function CalendarArt() {
+  const ink = "#08291e";
+  const bars = [
+    { x: 1, y: 0, span: 4, color: "#ffd966" },
+    { x: 0, y: 2, span: 3, color: "#ff9d8c" },
+    { x: 4, y: 2, span: 2, color: "#c9adff" },
+  ];
+  return (
+    <svg viewBox="0 0 640 400" aria-hidden="true">
+      <circle cx="320" cy="310" r="250" fill="#4cc48b" />
+      <g className="moves">
+        <g transform="rotate(4 320 230)">
+          <rect x="112" y="62" width="440" height="380" rx="20" fill="#00664f" />
+          <rect x="98" y="48" width="440" height="380" rx="20" fill="#ffffff" />
+          <path d="M98 116V68a20 20 0 0 1 20-20h400a20 20 0 0 1 20 20v48Z" fill="#00664f" />
+          <text x="318" y="94" textAnchor="middle" className="font-display" fontSize="32" fontWeight="600" fill="#ffffff">มิถุนายน</text>
+          {[180, 318, 456].map((x) => <rect key={x} x={x - 6} y="28" width="12" height="38" rx="6" fill={ink} />)}
+          {Array.from({ length: 28 }, (_, i) => (
+            <text key={i} x={134 + (i % 7) * 61} y={156 + Math.floor(i / 7) * 74} textAnchor="middle" className="font-display" fontSize="20" fontWeight="500" fill={ink}>{i + 1}</text>
+          ))}
+          {bars.map(({ x, y, span, color }) => (
+            <rect key={`${x}-${y}`} x={110 + x * 61} y={168 + y * 74} width={span * 61 - 12} height="20" rx="6" fill={color} />
+          ))}
+          <circle cx="317" cy="223" r="25" fill="none" stroke="#e5482d" strokeWidth="5" />
+        </g>
+      </g>
+    </svg>
+  );
+}

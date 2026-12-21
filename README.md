@@ -19,6 +19,15 @@ Data Structures, MON, 13:00, 15:00, Computer Lab 2
 
 The place is optional. Originally a standalone site: [LylatierN/MyTable](https://github.com/LylatierN/MyTable).
 
+### KU Calendar
+Kasetsart University's undergraduate academic calendar at `/kucalendar`, month by month, for your program (Thai or international), year of study and campus. Staff deadlines can be shown with a tickbox.
+
+To publish a new year for everyone (needs Node 22.18 or later), run this, then commit the file it writes to `calendarData/` and deploy:
+
+```bash
+npm run calendar -- path/to/calendar.pdf
+```
+
 ### KU Engineering Open House 2025
 Fullscreen slide presentation for the KU Faculty of Engineering Open House 2025. Covers CPE and SKE programs.
 

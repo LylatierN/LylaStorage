@@ -1,0 +1,4113 @@
+{
+ "year": 2569,
+ "events": [
+  {
+   "title": "นิสิตใหม่ : สอบวัดผลภาษาอังกฤษเพื่อจัดชั้นเรียน (KET 1)",
+   "detail": "รอบที่ 1 (TCAS 1 - 2)",
+   "note": "",
+   "start": "2026-05-07",
+   "end": "2026-05-15",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตใหม่ : สอบวัดผลภาษาอังกฤษเพื่อจัดชั้นเรียน (KET 1)",
+   "detail": "รอบที่ 2 (TCAS 3)",
+   "note": "",
+   "start": "2026-06-06",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตใหม่ : สอบวัดผลภาษาอังกฤษเพื่อจัดชั้นเรียน (KET 1)",
+   "detail": "รอบที่ 3 (TCAS 4)",
+   "note": "",
+   "start": "2026-06-09",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตใหม่ : ขึ้นทะเบียนเป็นนิสิตใหม่ออนไลน์ และชำระเงิน ค่าธรรมเนียมการศึกษา",
+   "detail": "รอบที่ 1 (TCAS 1 - 2)",
+   "note": "",
+   "start": "2026-05-25",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตใหม่ : ขึ้นทะเบียนเป็นนิสิตใหม่ออนไลน์ และชำระเงิน ค่าธรรมเนียมการศึกษา",
+   "detail": "รอบที่ 2 (TCAS 3-4)",
+   "note": "",
+   "start": "2026-06-06",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนวิชาฝึกปฏิบัติงานภาคสนาม สำหรับนิสิตคณะวนศาสตร์ ระดับปริญญาตรี บางเขน",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-24",
+   "end": "2027-03-26",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": [
+    "บางเขน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันชำระเงินค่าธรรมเนียมการศึกษา นิสิตต้องชำระเงินก่อน 2 วันทำการก่อนวันลงทะเบียนเรียน ของแต่ละชั้นปี",
+   "detail": "",
+   "note": "",
+   "start": "2026-05-25",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีหนี้สินค้างชำระ เนื่องจากกู้ยืมเงิน จากกองทุน กรอ. และ กยศ. ไม่เพียงพอหรือ ขอผ่อนผันไว้ ต้องชำระเงินให้เสร็จสิ้นก่อน การลงทะเบียนเรียน",
+   "detail": "",
+   "note": "",
+   "start": "2026-05-25",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันชำระเงินค่าธรรมเนียมการศึกษา นิสิตต้องชำระเงินก่อน 2 วันทำการก่อนวันลงทะเบียนเรียน ของแต่ละชั้นปี",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-13",
+   "end": "2026-07-24",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีหนี้สินค้างชำระ เนื่องจากกู้ยืมเงิน จากกองทุน กรอ. และ กยศ. ไม่เพียงพอหรือ ขอผ่อนผันไว้ ต้องชำระเงินให้เสร็จสิ้นก่อน การลงทะเบียนเรียน",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-13",
+   "end": "2026-07-24",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันชำระเงินค่าธรรมเนียมการศึกษา นิสิตต้องชำระเงินก่อน 2 วันทำการก่อนวันลงทะเบียนเรียน ของแต่ละชั้นปี",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-02",
+   "end": "2026-11-13",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีหนี้สินค้างชำระ เนื่องจากกู้ยืมเงิน จากกองทุน กรอ. และ กยศ. ไม่เพียงพอหรือ ขอผ่อนผันไว้ ต้องชำระเงินให้เสร็จสิ้นก่อน การลงทะเบียนเรียน",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-02",
+   "end": "2026-11-13",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันชำระเงินค่าธรรมเนียมการศึกษา นิสิตต้องชำระเงินก่อน 2 วันทำการก่อนวันลงทะเบียนเรียน ของแต่ละชั้นปี",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีหนี้สินค้างชำระ เนื่องจากกู้ยืมเงิน จากกองทุน กรอ. และ กยศ. ไม่เพียงพอหรือ ขอผ่อนผันไว้ ต้องชำระเงินให้เสร็จสิ้นก่อน การลงทะเบียนเรียน",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันชำระเงินค่าธรรมเนียมการศึกษา นิสิตต้องชำระเงินก่อน 2 วันทำการก่อนวันลงทะเบียนเรียน ของแต่ละชั้นปี",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-06",
+   "end": "2027-04-07",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีหนี้สินค้างชำระ เนื่องจากกู้ยืมเงิน จากกองทุน กรอ. และ กยศ. ไม่เพียงพอหรือ ขอผ่อนผันไว้ ต้องชำระเงินให้เสร็จสิ้นก่อน การลงทะเบียนเรียน",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-06",
+   "end": "2027-04-07",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันชำระเงินค่าธรรมเนียมการศึกษา นิสิตต้องชำระเงินก่อน 2 วันทำการก่อนวันลงทะเบียนเรียน ของแต่ละชั้นปี",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-21",
+   "end": "2027-05-25",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีหนี้สินค้างชำระ เนื่องจากกู้ยืมเงิน จากกองทุน กรอ. และ กยศ. ไม่เพียงพอหรือ ขอผ่อนผันไว้ ต้องชำระเงินให้เสร็จสิ้นก่อน การลงทะเบียนเรียน",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-21",
+   "end": "2027-05-25",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรับคำร้องขอผ่อนผันค่าธรรมเนียมการศึกษา ที่นำส่งถึงหน่วยงานที่รับผิดชอบงานทะเบียนนิสิต ในระดับวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-12",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรับคำร้องขอผ่อนผันค่าธรรมเนียมการศึกษา ที่นำส่งถึงหน่วยงานที่รับผิดชอบงานทะเบียนนิสิต ในระดับวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-24",
+   "end": "2026-07-24",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรับคำร้องขอผ่อนผันค่าธรรมเนียมการศึกษา ที่นำส่งถึงหน่วยงานที่รับผิดชอบงานทะเบียนนิสิต ในระดับวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-13",
+   "end": "2026-11-13",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรับคำร้องขอผ่อนผันค่าธรรมเนียมการศึกษา ที่นำส่งถึงหน่วยงานที่รับผิดชอบงานทะเบียนนิสิต ในระดับวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรับคำร้องขอผ่อนผันค่าธรรมเนียมการศึกษา ที่นำส่งถึงหน่วยงานที่รับผิดชอบงานทะเบียนนิสิต ในระดับวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-07",
+   "end": "2027-04-07",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรับคำร้องขอผ่อนผันค่าธรรมเนียมการศึกษา ที่นำส่งถึงหน่วยงานที่รับผิดชอบงานทะเบียนนิสิต ในระดับวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-25",
+   "end": "2027-05-25",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "บางเขน/กำแพงแสน",
+   "note": "",
+   "start": "2026-05-25",
+   "end": "2026-06-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": [
+    "บางเขน",
+    "กำแพงแสน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "บางเขน/กำแพงแสน",
+   "note": "",
+   "start": "2026-07-13",
+   "end": "2026-07-24",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": [
+    "บางเขน",
+    "กำแพงแสน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "บางเขน/กำแพงแสน",
+   "note": "",
+   "start": "2026-11-02",
+   "end": "2026-11-13",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": [
+    "บางเขน",
+    "กำแพงแสน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "บางเขน/กำแพงแสน",
+   "note": "",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": [
+    "บางเขน",
+    "กำแพงแสน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "ศรีราชา",
+   "note": "",
+   "start": "2026-06-01",
+   "end": "2026-06-26",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": [
+    "ศรีราชา"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "ศรีราชา",
+   "note": "",
+   "start": "2026-07-20",
+   "end": "2026-08-07",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": [
+    "ศรีราชา"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "ศรีราชา",
+   "note": "",
+   "start": "2026-11-02",
+   "end": "2026-11-27",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": [
+    "ศรีราชา"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตที่มีคะแนนเฉลี่ยสะสมต่ำกว่า 2.00 ต้องเข้าพบ อ.ที่ปรึกษา ก่อนการชำระเงินและลงทะเบียนเรียน เพื่อให้ อ.ที่ปรึกษา เห็นชอบและปลดล็อคการลงทะเบียนเรียนผ่านระบบ",
+   "detail": "ศรีราชา",
+   "note": "",
+   "start": "2026-12-21",
+   "end": "2027-01-08",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": [
+    "ศรีราชา"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มกิจกรรมนิสิตใหม่ บางเขน",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-13",
+   "end": "2026-06-13",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": [
+    "บางเขน"
+   ],
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "โครงการก้าวแรกสู่ศาสตร์แห่งแผ่นดิน สำหรับนิสิตใหม่ (ดูประกาศแต่ละวิทยาเขตอีกครั้ง)",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-15",
+   "end": "2026-06-18",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 66 และน้อยกว่า",
+   "note": "",
+   "start": "2026-06-16",
+   "end": "2026-06-16",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 66 และน้อยกว่า",
+   "note": "",
+   "start": "2026-07-30",
+   "end": "2026-07-30",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 66 และน้อยกว่า",
+   "note": "",
+   "start": "2026-11-17",
+   "end": "2026-11-17",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 66 และน้อยกว่า",
+   "note": "",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 66 และน้อยกว่า",
+   "note": "",
+   "start": "2027-04-08",
+   "end": "2027-04-08",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 66 และน้อยกว่า",
+   "note": "",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 67",
+   "note": "",
+   "start": "2026-06-17",
+   "end": "2026-06-17",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    67
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 67",
+   "note": "",
+   "start": "2026-07-30",
+   "end": "2026-07-30",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    67
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 67",
+   "note": "",
+   "start": "2026-11-19",
+   "end": "2026-11-19",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    67
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 67",
+   "note": "",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    67
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 67",
+   "note": "",
+   "start": "2027-04-08",
+   "end": "2027-04-08",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    67
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 67",
+   "note": "",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    67
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 68",
+   "note": "",
+   "start": "2026-06-18",
+   "end": "2026-06-18",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    68
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 68",
+   "note": "",
+   "start": "2026-07-31",
+   "end": "2026-07-31",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    68
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 68",
+   "note": "",
+   "start": "2026-11-20",
+   "end": "2026-11-20",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    68
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 68",
+   "note": "",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    68
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 68",
+   "note": "",
+   "start": "2027-04-09",
+   "end": "2027-04-09",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    68
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 68",
+   "note": "",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    68
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 69",
+   "note": "",
+   "start": "2026-06-19",
+   "end": "2026-06-19",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 69",
+   "note": "",
+   "start": "2026-07-31",
+   "end": "2026-07-31",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 69",
+   "note": "",
+   "start": "2026-11-18",
+   "end": "2026-11-18",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 69",
+   "note": "",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 69",
+   "note": "",
+   "start": "2027-04-09",
+   "end": "2027-04-09",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินแล้ว",
+   "detail": "นิสิตรหัส 69",
+   "note": "",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันปฐมนิเทศสำหรับนิสิตต่างชาติ",
+   "detail": "",
+   "note": "เฉพาะบางเขนเท่านั้น",
+   "start": "2026-07-31",
+   "end": "2026-07-31",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": [
+    "บางเขน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันปฐมนิเทศสำหรับนิสิตต่างชาติ",
+   "detail": "",
+   "note": "เฉพาะบางเขนเท่านั้น",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": [
+    "บางเขน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการจัดทำรายละเอียดของรายวิชาออนไลน์ (มคอ.3 เดิม) และรายละเอียดของประสบการณ์ภาคสนาม ออนไลน์ (มคอ.4 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-21",
+   "end": "2026-06-21",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการจัดทำรายละเอียดของรายวิชาออนไลน์ (มคอ.3 เดิม) และรายละเอียดของประสบการณ์ภาคสนาม ออนไลน์ (มคอ.4 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-02",
+   "end": "2026-08-02",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการจัดทำรายละเอียดของรายวิชาออนไลน์ (มคอ.3 เดิม) และรายละเอียดของประสบการณ์ภาคสนาม ออนไลน์ (มคอ.4 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-22",
+   "end": "2026-11-22",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการจัดทำรายละเอียดของรายวิชาออนไลน์ (มคอ.3 เดิม) และรายละเอียดของประสบการณ์ภาคสนาม ออนไลน์ (มคอ.4 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปิดภาคการศึกษา (วันเริ่มการสอน)",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-22",
+   "end": "2026-06-22",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มลงทะเบียนเรียนไม่ระบุสาขาวิชา",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-22",
+   "end": "2026-06-22",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มคิดค่าปรับการลงทะเบียนเรียนล่าช้า และชำระเงินล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-22",
+   "end": "2026-06-22",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปิดภาคการศึกษา (วันเริ่มการสอน)",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-03",
+   "end": "2026-08-03",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มลงทะเบียนเรียนไม่ระบุสาขาวิชา",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-03",
+   "end": "2026-08-03",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มคิดค่าปรับการลงทะเบียนเรียนล่าช้า และชำระเงินล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-03",
+   "end": "2026-08-03",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปิดภาคการศึกษา (วันเริ่มการสอน)",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มลงทะเบียนเรียนไม่ระบุสาขาวิชา",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มคิดค่าปรับการลงทะเบียนเรียนล่าช้า และชำระเงินล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปิดภาคการศึกษา (วันเริ่มการสอน)",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มลงทะเบียนเรียนไม่ระบุสาขาวิชา",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มคิดค่าปรับการลงทะเบียนเรียนล่าช้า และชำระเงินล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปิดภาคการศึกษา (วันเริ่มการสอน)",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-19",
+   "end": "2027-04-19",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มลงทะเบียนเรียนไม่ระบุสาขาวิชา",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-19",
+   "end": "2027-04-19",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มคิดค่าปรับการลงทะเบียนเรียนล่าช้า และชำระเงินล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-19",
+   "end": "2027-04-19",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปิดภาคการศึกษา (วันเริ่มการสอน)",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มลงทะเบียนเรียนไม่ระบุสาขาวิชา",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเริ่มคิดค่าปรับการลงทะเบียนเรียนล่าช้า และชำระเงินล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-22",
+   "end": "2026-06-26",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop)",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-22",
+   "end": "2026-06-26",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-03",
+   "end": "2026-08-07",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop)",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-03",
+   "end": "2026-08-07",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop)",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop)",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop)",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงินล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-31",
+   "end": "2027-06-04",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop)",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-31",
+   "end": "2027-06-04",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงิน ผ่านธนาคารล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-29",
+   "end": "2026-07-03",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop) KU3 online โดยต้องผ่านความเห็นชอบจาก อ.ผู้สอน",
+   "detail": "",
+   "note": "",
+   "start": "2026-06-29",
+   "end": "2026-07-03",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงิน ผ่านธนาคารล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-10",
+   "end": "2026-08-14",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop) KU3 online โดยต้องผ่านความเห็นชอบจาก อ.ผู้สอน",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-10",
+   "end": "2026-08-14",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงิน ผ่านธนาคารล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop) KU3 online โดยต้องผ่านความเห็นชอบจาก อ.ผู้สอน",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงิน ผ่านธนาคารล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop) KU3 online โดยต้องผ่านความเห็นชอบจาก อ.ผู้สอน",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงิน ผ่านธนาคารล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop) KU3 online โดยต้องผ่านความเห็นชอบจาก อ.ผู้สอน",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันลงทะเบียนเรียนสำหรับนิสิตที่ชำระเงิน ผ่านธนาคารล่าช้า และลงทะเบียนเรียนไม่ทัน ตามวันและเวลาที่กำหนดให้",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันเปลี่ยนแปลงรายวิชา (Add/Drop) KU3 online โดยต้องผ่านความเห็นชอบจาก อ.ผู้สอน",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันพิมพ์ใบเสร็จรับเงิน (KU2) ออนไลน์",
+   "detail": "",
+   "note": "นิสิตสามารถพิมพ์ได้ในวันถัดไปหลังจากชำระเงิน ค่าธรรมเนียมการศึกษาเรียบร้อยแล้ว",
+   "start": "",
+   "end": "",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันพิมพ์ใบเสร็จรับเงิน (KU2) ออนไลน์",
+   "detail": "",
+   "note": "นิสิตสามารถพิมพ์ได้ในวันถัดไปหลังจากชำระเงินค่าธรรมเนียม การศึกษาเรียบร้อยแล้ว",
+   "start": "",
+   "end": "",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันพิมพ์ใบเสร็จรับเงิน (KU2) ออนไลน์",
+   "detail": "",
+   "note": "นิสิตสามารถพิมพ์ได้ในวันถัดไปหลังจากชำระเงิน ค่าธรรมเนียมการศึกษาเรียบร้อยแล้ว",
+   "start": "",
+   "end": "",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยไม่บันทึกอักษร W ใน ใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-04",
+   "end": "2026-07-21",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยไม่บันทึกอักษร W ใน ใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-13",
+   "end": "2026-09-01",
+   "warning": "The PDF says Saturday for 13 Aug, but that is a Thursday.",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยไม่บันทึกอักษร W ใน ใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-05",
+   "end": "2026-12-22",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยไม่บันทึกอักษร W ใน ใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-16",
+   "end": "2027-02-02",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยไม่บันทึกอักษร W ใน ใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-01",
+   "end": "2027-05-24",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยไม่บันทึกอักษร W ใน ใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-12",
+   "end": "2027-07-05",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันคัดชื่อออกและพ้นสภาพการเป็นนิสิต",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-06",
+   "end": "2026-07-06",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันคัดชื่อออกและพ้นสภาพการเป็นนิสิต",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-17",
+   "end": "2026-08-17",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันคัดชื่อออกและพ้นสภาพการเป็นนิสิต",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันคัดชื่อออกและพ้นสภาพการเป็นนิสิต",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "warning": "The PDF says Tuesday for 18 Jan, but that is a Monday.",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันไหว้ครู (ดูประกาศแต่ละวิทยาเขตอีกครั้ง)",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-09",
+   "end": "2026-07-09",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของนิสิตที่คาดว่าจะสำเร็จการศึกษา ยื่นขอจบ ผ่านระบบ",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-21",
+   "end": "2026-07-21",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของนิสิตที่คาดว่าจะสำเร็จการศึกษา ยื่นขอจบ ผ่านระบบ",
+   "detail": "",
+   "note": "",
+   "start": "2026-09-01",
+   "end": "2026-09-01",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของนิสิตที่คาดว่าจะสำเร็จการศึกษา ยื่นขอจบ ผ่านระบบ",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของนิสิตที่คาดว่าจะสำเร็จการศึกษา ยื่นขอจบ ผ่านระบบ",
+   "detail": "",
+   "note": "",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของนิสิตที่คาดว่าจะสำเร็จการศึกษา ยื่นขอจบ ผ่านระบบ",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-24",
+   "end": "2027-05-24",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของนิสิตที่คาดว่าจะสำเร็จการศึกษา ยื่นขอจบ ผ่านระบบ",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-05",
+   "end": "2027-07-05",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันเริ่มคิดค่าธรรมเนียมขอจบล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-07-22",
+   "end": "2026-07-22",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันเริ่มคิดค่าธรรมเนียมขอจบล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-09-02",
+   "end": "2026-09-02",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันเริ่มคิดค่าธรรมเนียมขอจบล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันเริ่มคิดค่าธรรมเนียมขอจบล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันเริ่มคิดค่าธรรมเนียมขอจบล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-25",
+   "end": "2027-05-25",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันเริ่มคิดค่าธรรมเนียมขอจบล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-06",
+   "end": "2027-07-06",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยบันทึกอักษร W ในใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "หากดำเนินการเรียบร้อยแล้ว นิสิตต้องพิมพ์รายงานการลงทะเบียน เรียนเก็บไว้เป็นหลักฐาน",
+   "start": "2026-07-22",
+   "end": "2026-08-20",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยบันทึกอักษร W ในใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "หากดำเนินการเรียบร้อยแล้ว นิสิตต้องพิมพ์รายงานการลงทะเบียน เรียนเก็บไว้เป็นหลักฐาน",
+   "start": "2026-09-02",
+   "end": "2026-10-01",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยบันทึกอักษร W ในใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "หากดำเนินการเรียบร้อยแล้ว นิสิตต้องพิมพ์รายงานการลงทะเบียน เรียนเก็บไว้เป็นหลักฐาน",
+   "start": "2026-12-23",
+   "end": "2027-01-21",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชา โดยบันทึกอักษร W ในใบรายงานผลการศึกษา",
+   "detail": "",
+   "note": "หากดำเนินการเรียบร้อยแล้ว นิสิตต้องพิมพ์รายงานการลงทะเบียน เรียนเก็บไว้เป็นหลักฐาน",
+   "start": "2027-02-03",
+   "end": "2027-03-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันทดสอบวัดความรู้ความสามารถด้านภาษาอังกฤษ สำหรับ นิสิตที่จะสำเร็จการศึกษา ระดับปริญญาตรี มหาวิทยาลัยเกษตรศาสตร์ (Exit-Exam)",
+   "detail": "",
+   "note": "ช่วงเดือน มิ.ย. - ส.ค.69 * เฉพาะนิสิตรหัส 67 (หลักสูตร 4 ปี) นิสิตรหัส 66 (หลักสูตร 5 ปี และหลักสูตร 6 ปี) และนิสิตรหัส 68 หลักสูตรต่อเนื่องวิทยาลัยบูรณาการ ศาสตร์ (ดูประกาศอีกครั้ง)",
+   "start": "",
+   "end": "",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    67,
+    66,
+    68
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "งานวันเกษตรแฟร์ (ดูประกาศแต่ละวิทยาเขตอีกครั้ง)",
+   "detail": "บางเขน",
+   "note": "",
+   "start": "2027-01-29",
+   "end": "2027-02-06",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": [
+    "บางเขน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "งานวันเกษตรแฟร์ (ดูประกาศแต่ละวิทยาเขตอีกครั้ง)",
+   "detail": "ศรีราชา",
+   "note": "ดูประกาศวิทยาเขตอีกครั้ง",
+   "start": "",
+   "end": "",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": [
+    "ศรีราชา"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "งานวันเกษตรแฟร์ (ดูประกาศแต่ละวิทยาเขตอีกครั้ง)",
+   "detail": "สกลนคร",
+   "note": "ดูประกาศวิทยาเขตอีกครั้ง",
+   "start": "",
+   "end": "",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": [
+    "สกลนคร"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "งานวันเกษตรแฟร์ (ดูประกาศแต่ละวิทยาเขตอีกครั้ง)",
+   "detail": "กำแพงแสน",
+   "note": "",
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": [
+    "กำแพงแสน"
+   ],
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตกรอกแบบประเมินการสอน ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-10",
+   "end": "2026-08-14",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตกรอกแบบประเมินการสอน ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2026-09-14",
+   "end": "2026-09-18",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตกรอกแบบประเมินการสอน ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตกรอกแบบประเมินการสอน ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบกลางภาค",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-15",
+   "end": "2026-08-23",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบกลางภาค",
+   "detail": "",
+   "note": "",
+   "start": "2026-09-19",
+   "end": "2026-09-27",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบกลางภาค",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-09",
+   "end": "2027-01-17",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบกลางภาค",
+   "detail": "",
+   "note": "",
+   "start": "2027-02-20",
+   "end": "2027-02-28",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-24",
+   "end": "2026-08-24",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2026-09-28",
+   "end": "2026-09-28",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 1",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-01",
+   "end": "2027-03-01",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการขอคืนเงินค่าธรรมเนียมการศึกษา สำหรับ กรณีได้รับการยกเว้น",
+   "detail": "",
+   "note": "ให้เป็นไปตามประกาศเงื่อนไขของแต่ละวิทยาเขต",
+   "start": "2026-08-20",
+   "end": "2026-08-20",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการขอคืนเงินค่าธรรมเนียมการศึกษา สำหรับ กรณีได้รับการยกเว้น",
+   "detail": "",
+   "note": "ให้เป็นไปตามประกาศเงื่อนไขของแต่ละวิทยาเขต",
+   "start": "2026-10-01",
+   "end": "2026-10-01",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการขอคืนเงินค่าธรรมเนียมการศึกษา สำหรับ กรณีได้รับการยกเว้น",
+   "detail": "",
+   "note": "ให้เป็นไปตามประกาศเงื่อนไขของแต่ละวิทยาเขต",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการขอคืนเงินค่าธรรมเนียมการศึกษา สำหรับ กรณีได้รับการยกเว้น",
+   "detail": "",
+   "note": "ให้เป็นไปตามประกาศเงื่อนไขของแต่ละวิทยาเขต",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2026-08-21",
+   "end": "2026-09-07",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2026-10-02",
+   "end": "2026-10-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-22",
+   "end": "2027-02-01",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-05",
+   "end": "2027-03-15",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา และมีค่าปรับ)",
+   "detail": "",
+   "note": "",
+   "start": "2026-09-08",
+   "end": "2026-10-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา และมีค่าปรับ)",
+   "detail": "",
+   "note": "",
+   "start": "2026-10-13",
+   "end": "2026-11-23",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา และมีค่าปรับ)",
+   "detail": "",
+   "note": "",
+   "start": "2027-02-02",
+   "end": "2027-03-08",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันขอถอนวิชาเรียนบางรายวิชาผ่านระบบ โดยบันทึกอักษร W ในใบรายงานผลการศึกษา (ต้องผ่านความเห็นชอบจากอาจารย์ ผู้สอนและอาจารย์ที่ปรึกษา และมีค่าปรับ)",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-16",
+   "end": "2027-04-19",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันซ้อมย่อยและซ้อมใหญ่พิธีพระราชทานปริญญาบัตร",
+   "detail": "",
+   "note": "(ดูประกาศมหาวิทยาลัยอีกครั้ง และไม่งดการเรียนการสอน)",
+   "start": "2026-09-30",
+   "end": "2026-10-03",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันพิธีพระราชทานปริญญาบัตร",
+   "detail": "",
+   "note": "(ดูประกาศมหาวิทยาลัยอีกครั้ง)",
+   "start": "2026-10-05",
+   "end": "2026-10-08",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai",
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการขอเทียบโอนรายวิชาสำหรับนิสิตเข้าใหม่ และนิสิตโครงการเรียนล่วงหน้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-10-07",
+   "end": "2026-10-07",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการขอเทียบโอนรายวิชาสำหรับนิสิตเข้าใหม่ และนิสิตโครงการเรียนล่วงหน้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-19",
+   "end": "2026-11-19",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    69
+   ],
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตทำแบบประเมินการสอนออนไลน์ ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ทำแบบประเมินตนเองออนไลน์",
+   "detail": "",
+   "note": "",
+   "start": "2026-10-12",
+   "end": "2026-10-16",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตทำแบบประเมินการสอนออนไลน์ ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ทำแบบประเมินตนเองออนไลน์",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตทำแบบประเมินการสอนออนไลน์ ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ทำแบบประเมินตนเองออนไลน์",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "นิสิตทำแบบประเมินการสอนออนไลน์ ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ทำแบบประเมินตนเองออนไลน์",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งเอกสารขอลาพักการศึกษา ถึงหน่วยทะเบียนกลางแต่ละวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2026-10-16",
+   "end": "2026-10-16",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งเอกสารขอลาพักการศึกษา ถึงหน่วยทะเบียนกลางแต่ละวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-27",
+   "end": "2026-11-27",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งเอกสารขอลาพักการศึกษา ถึงหน่วยทะเบียนกลางแต่ละวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งเอกสารขอลาพักการศึกษา ถึงหน่วยทะเบียนกลางแต่ละวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-23",
+   "end": "2027-04-23",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งเอกสารขอลาพักการศึกษา ถึงหน่วยทะเบียนกลางแต่ละวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งเอกสารขอลาพักการศึกษา ถึงหน่วยทะเบียนกลางแต่ละวิทยาเขต",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคปกติ",
+   "note": "",
+   "start": "2026-10-16",
+   "end": "2026-10-16",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคปกติ",
+   "note": "",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคปกติ",
+   "note": "",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคพิเศษ",
+   "note": "",
+   "start": "2026-10-18",
+   "end": "2026-10-18",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคพิเศษ",
+   "note": "",
+   "start": "2026-11-29",
+   "end": "2026-11-29",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคพิเศษ",
+   "note": "",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคพิเศษ",
+   "note": "",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคพิเศษ",
+   "note": "",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการสอนนิสิตระดับปริญญาตรี",
+   "detail": "นิสิตภาคพิเศษ",
+   "note": "",
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2026-10-19",
+   "end": "2026-10-30",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-30",
+   "end": "2026-12-11",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-15",
+   "end": "2027-03-26",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-26",
+   "end": "2027-05-07",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-29",
+   "end": "2027-05-31",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-10",
+   "end": "2027-07-12",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันปิดภาคการศึกษา (วันจบการศึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-02",
+   "end": "2026-11-02",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันปิดภาคการศึกษา (วันจบการศึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันปิดภาคการศึกษา (วันจบการศึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-29",
+   "end": "2027-03-29",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันปิดภาคการศึกษา (วันจบการศึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-10",
+   "end": "2027-05-10",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันปิดภาคการศึกษา (วันจบการศึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันปิดภาคการศึกษา (วันจบการศึกษา)",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-13",
+   "end": "2027-07-13",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกข้อมูลกิจกรรม เสริมหลักสูตรของนิสิตที่จะจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกข้อมูลกิจกรรม เสริมหลักสูตรของนิสิตที่จะจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-13",
+   "end": "2027-07-13",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการยื่นผลการทดสอบภาษาอังกฤษ สำหรับ นิสิตที่ไม่ได้เข้าทดสอบตามที่มหาวิทยาลัยกำหนด",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-02",
+   "end": "2026-11-02",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการยื่นผลการทดสอบภาษาอังกฤษ สำหรับ นิสิตที่ไม่ได้เข้าทดสอบตามที่มหาวิทยาลัยกำหนด",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการยื่นผลการทดสอบภาษาอังกฤษ สำหรับ นิสิตที่ไม่ได้เข้าทดสอบตามที่มหาวิทยาลัยกำหนด",
+   "detail": "",
+   "note": "",
+   "start": "2027-03-29",
+   "end": "2027-03-29",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการยื่นผลการทดสอบภาษาอังกฤษ สำหรับ นิสิตที่ไม่ได้เข้าทดสอบตามที่มหาวิทยาลัยกำหนด",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-10",
+   "end": "2027-05-10",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการยื่นผลการทดสอบภาษาอังกฤษ สำหรับ นิสิตที่ไม่ได้เข้าทดสอบตามที่มหาวิทยาลัยกำหนด",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการยื่นผลการทดสอบภาษาอังกฤษ สำหรับ นิสิตที่ไม่ได้เข้าทดสอบตามที่มหาวิทยาลัยกำหนด",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-13",
+   "end": "2027-07-13",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งคะแนนสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-12",
+   "end": "2026-11-12",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งคะแนนสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งคะแนนสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-07",
+   "end": "2027-04-07",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งคะแนนสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-17",
+   "end": "2027-05-17",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งคะแนนสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-11",
+   "end": "2027-06-11",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการส่งคะแนนสอบไล่",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-22",
+   "end": "2027-07-22",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-16",
+   "end": "2026-11-16",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-12",
+   "end": "2027-04-12",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "อาจารย์ดูสรุปผลประเมินการสอนของนิสิต ครั้งที่ 2",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-21",
+   "end": "2027-05-21",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการเปลี่ยนแปลงคะแนน สำหรับนิสิตที่ขอจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-19",
+   "end": "2026-11-19",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการเปลี่ยนแปลงคะแนน สำหรับนิสิตที่ขอจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการเปลี่ยนแปลงคะแนน สำหรับนิสิตที่ขอจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการเปลี่ยนแปลงคะแนน สำหรับนิสิตที่ขอจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-24",
+   "end": "2027-05-24",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการเปลี่ยนแปลงคะแนน สำหรับนิสิตที่ขอจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-18",
+   "end": "2027-06-18",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการเปลี่ยนแปลงคะแนน สำหรับนิสิตที่ขอจบการศึกษา",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-29",
+   "end": "2027-07-29",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกขอจบการศึกษาล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2026-11-23",
+   "end": "2026-11-23",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกขอจบการศึกษาล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกขอจบการศึกษาล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-26",
+   "end": "2027-04-26",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกขอจบการศึกษาล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกขอจบการศึกษาล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-24",
+   "end": "2027-06-24",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการบันทึกขอจบการศึกษาล่าช้า",
+   "detail": "",
+   "note": "",
+   "start": "2027-08-05",
+   "end": "2027-08-05",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": [
+    66
+   ],
+   "orBelow": true
+  },
+  {
+   "title": "วันสุดท้ายของการรายงานผลการดำเนินงานของรายวิชา ออนไลน์ (มคอ.5 เดิม) และรายงานผลการดำเนินการของ ประสบการณ์ภาคสนามออนไลน์ (มคอ.6 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรายงานผลการดำเนินงานของรายวิชา ออนไลน์ (มคอ.5 เดิม) และรายงานผลการดำเนินการของ ประสบการณ์ภาคสนามออนไลน์ (มคอ.6 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรายงานผลการดำเนินงานของรายวิชา ออนไลน์ (มคอ.5 เดิม) และรายงานผลการดำเนินการของ ประสบการณ์ภาคสนามออนไลน์ (มคอ.6 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรายงานผลการดำเนินงานของรายวิชา ออนไลน์ (มคอ.5 เดิม) และรายงานผลการดำเนินการของ ประสบการณ์ภาคสนามออนไลน์ (มคอ.6 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-09",
+   "end": "2027-06-09",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการแก้ไขคะแนน I และ N หากไม่ปฏิบัติตามนี้ให้ถือว่าปรับระดับคะแนนเป็น F โดยอัตโนมัติ",
+   "detail": "",
+   "note": "",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการแก้ไขคะแนน I และ N หากไม่ปฏิบัติตามนี้ให้ถือว่าปรับระดับคะแนนเป็น F โดยอัตโนมัติ",
+   "detail": "",
+   "note": "",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "warning": "",
+   "semester": "ภาคต้น",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการแก้ไขคะแนน I และ N หากไม่ปฏิบัติตามนี้ให้ถือว่าปรับระดับคะแนนเป็น F โดยอัตโนมัติ",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-07",
+   "end": "2027-05-07",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการแก้ไขคะแนน I และ N หากไม่ปฏิบัติตามนี้ให้ถือว่าปรับระดับคะแนนเป็น F โดยอัตโนมัติ",
+   "detail": "",
+   "note": "",
+   "start": "2027-06-16",
+   "end": "2027-06-16",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการแก้ไขคะแนน I และ N หากไม่ปฏิบัติตามนี้ให้ถือว่าปรับระดับคะแนนเป็น F โดยอัตโนมัติ",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการแก้ไขคะแนน I และ N หากไม่ปฏิบัติตามนี้ให้ถือว่าปรับระดับคะแนนเป็น F โดยอัตโนมัติ",
+   "detail": "",
+   "note": "",
+   "start": "2027-08-20",
+   "end": "2027-08-20",
+   "warning": "",
+   "semester": "ภาคฤดูร้อน พ.ศ. 2570",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": false,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรายงานผลการดำเนินการของหลักสูตร (มคอ.7 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "thai"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  },
+  {
+   "title": "วันสุดท้ายของการรายงานผลการดำเนินการของหลักสูตร (มคอ.7 เดิม)",
+   "detail": "",
+   "note": "",
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "warning": "",
+   "semester": "ภาคปลาย",
+   "programs": [
+    "international"
+   ],
+   "campuses": null,
+   "staff": true,
+   "codes": null,
+   "orBelow": false
+  }
+ ]
+}

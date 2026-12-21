@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Footer from "@/components/Footer";
-import { MyTableArt, NotesArt, OpenhouseArt, QRArt } from "./_home/art";
+import { CalendarArt, MyTableArt, NotesArt, OpenhouseArt, QRArt } from "./_home/art";
 import "./_home/home.css";
 
 // `look` picks the card's colours in home.css.
@@ -32,6 +32,13 @@ const projects = [
     description: "Lay out your week of classes and save it as an image.",
     look: "mytable",
     Art: MyTableArt,
+  },
+  {
+    slug: "kucalendar",
+    title: "KU Calendar",
+    description: "Turn KU's academic calendar PDF into dates for your program and year.",
+    look: "calendar",
+    Art: CalendarArt,
   },
 ];
 
