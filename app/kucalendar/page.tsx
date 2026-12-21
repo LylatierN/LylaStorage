@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import CalendarApp from './CalendarApp';
 import KeyDates from './KeyDates';
+import Notice from './Notice';
 import { sharedCalendars } from './shared';
 
 export function generateMetadata(): Metadata {
@@ -22,6 +23,7 @@ export default function CalendarPage() {
   const shared = sharedCalendars();
   return (
     <main>
+      <Notice />
       <CalendarApp shared={shared} />
       {shared[0] && <KeyDates calendar={shared[0]} />}
     </main>

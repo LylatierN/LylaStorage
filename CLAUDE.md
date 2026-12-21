@@ -60,6 +60,7 @@ Shows KU's yearly undergraduate calendar. The years everyone sees are `calendarD
 - `calendar.ts`: date helpers, filtering by program, year, campus and staff, colours, storage.
 - `MonthGrid.tsx`, `EventList.tsx`: markup only. `CalendarApp.tsx`: state and controls.
 - `KeyDates.tsx`: Thai term dates for search engines, server-rendered. `page.tsx`: Thai title and description, using the newest year.
+- `Notice.tsx`: the "not an official page" pop-up, once per visit (sessionStorage key `calendar_notice_seen`).
 
 ### RTnotes
 
