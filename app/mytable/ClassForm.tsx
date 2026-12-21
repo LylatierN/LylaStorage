@@ -1,0 +1,59 @@
+'use client';
+
+import { useState } from 'react';
+import { DAYS, validate, type ClassInput, type Day } from './schedule';
+
+const FIELD =
+  'w-full min-w-0 rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 text-sm focus:outline-none focus:border-[var(--foreground)]';
+const LABEL = 'block text-sm font-medium space-y-1';
+
+export default function ClassForm({ onAdd }: { onAdd: (item: ClassInput) => void }) {
+  const [input, setInput] = useState<ClassInput>({ name: '', place: '', day: 'MON', start: '08:00', end: '09:00' });
+  const [error, setError] = useState('');
+
+  const change = (patch: Partial<ClassInput>) => {
+    setInput((prev) => ({ ...prev, ...patch }));
+    setError('');
+  };
+
+  return (
+    <form
+      className="rounded-xl bg-[var(--surface)] p-4"
+      onSubmit={(e) => {
+        e.preventDefault();
+        const problem = validate(input);
+        if (problem) return setError(problem);
+        onAdd({ ...input, name: input.name.trim(), place: input.place.trim() });
+      }}
+    >
+      <div className="grid gap-4 items-end md:grid-cols-[2fr_2fr_1.2fr_2fr_auto]">
+        <label className={LABEL}>
+          <span>Class name</span>
+          <input className={FIELD} value={input.name} onChange={(e) => change({ name: e.target.value })} />
+        </label>
+        <label className={LABEL}>
+          <span>Place (optional)</span>
+          <input className={FIELD} value={input.place} onChange={(e) => change({ place: e.target.value })} />
+        </label>
+        <label className={LABEL}>
+          <span>Day</span>
+          <select className={FIELD} value={input.day} onChange={(e) => change({ day: e.target.value as Day })}>
+            {DAYS.map((d) => <option key={d.id} value={d.id}>{d.label}</option>)}
+          </select>
+        </label>
+        <div className="grid grid-cols-2 gap-2">
+          <label className={LABEL}>
+            <span>Start</span>
+            <input type="time" className={FIELD} value={input.start} onChange={(e) => change({ start: e.target.value })} />
+          </label>
+          <label className={LABEL}>
+            <span>End</span>
+            <input type="time" className={FIELD} value={input.end} onChange={(e) => change({ end: e.target.value })} />
+          </label>
+        </div>
+        <button className="rounded-lg bg-[var(--bar)] text-[var(--bar-ink)] px-5 py-2 text-sm font-bold hover:opacity-85 transition-opacity">Add class</button>
+      </div>
+      {error && <p role="alert" className="mt-3 text-sm text-red-300">{error}</p>}
+    </form>
+  );
+}

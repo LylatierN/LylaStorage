@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Footer from "@/components/Footer";
-import { NotesArt, OpenhouseArt, QRArt } from "./_home/art";
+import { MyTableArt, NotesArt, OpenhouseArt, QRArt } from "./_home/art";
 import "./_home/home.css";
 
 // `look` picks the card's colours in home.css.
@@ -25,6 +25,13 @@ const projects = [
     description: "Remote-controlled slides for KU Engineering's open house.",
     look: "openhouse",
     Art: OpenhouseArt,
+  },
+  {
+    slug: "mytable",
+    title: "MyTable",
+    description: "Lay out your week of classes and save it as an image.",
+    look: "mytable",
+    Art: MyTableArt,
   },
 ];
 

@@ -1,10 +1,11 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { downloadBlob } from '@/lib/download';
 import { scanWarning } from './color';
 import ContentPanel from './ContentPanel';
 import { buildPayload, DEFAULT_INPUTS, type Inputs, type Tab } from './payload';
-import { buildSVG, downloadBlob, drawCanvas, type QRMatrix } from './render';
+import { buildSVG, drawCanvas, type QRMatrix } from './render';
 import { DEFAULT_SETTINGS, loadSettings, saveSettings, type Settings } from './settings';
 import SettingsPanel from './SettingsPanel';
 

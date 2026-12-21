@@ -1,4 +1,4 @@
-// Turns a generated QR matrix into canvas pixels or SVG, plus file download.
+// Turns a generated QR matrix into canvas pixels or SVG.
 import type { Settings } from './settings';
 
 /** The part of qrcode-generator's result we use. */
@@ -59,13 +59,4 @@ export function buildSVG(qr: QRMatrix, s: Settings): string {
     ...(eyePath ? [`<path fill="${eye}" d="${eyePath}"/>`] : []),
     '</svg>',
   ].join('\n');
-}
-
-export function downloadBlob(blob: Blob, filename: string) {
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = filename;
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 5000);
 }

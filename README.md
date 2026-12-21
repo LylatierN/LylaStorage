@@ -10,6 +10,15 @@ Generate QR codes for URLs, plain text, Wi-Fi, email, phone numbers, and SMS. Cu
 ### RTnotes
 A markdown editor with Obsidian-style live preview at `/rtnotes`: syntax is hidden until the cursor touches it. Notes are stored in the browser with Yjs and IndexedDB, and export as `.md` files. Built on CodeMirror 6.
 
+### MyTable
+A weekly class timetable maker at `/mytable`. Add classes from Monday to Saturday, 8:00 to 21:00, and save the week as a PNG. Classes are kept in the browser, and can be saved to or opened from a `.txt` file with one class per line:
+
+```
+Data Structures, MON, 13:00, 15:00, Computer Lab 2
+```
+
+The place is optional. Originally a standalone site: [LylatierN/MyTable](https://github.com/LylatierN/MyTable).
+
 ### KU Engineering Open House 2025
 Fullscreen slide presentation for the KU Faculty of Engineering Open House 2025. Covers CPE and SKE programs.
 

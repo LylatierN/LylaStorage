@@ -24,6 +24,7 @@ Each project is a folder in `app/` with its own `layout.tsx`. Only `/resume` and
 | `/` | `app/page.tsx` | `projects` array at the top; card pictures in `app/_home/art.tsx`, colours in `app/_home/home.css` |
 | `/rtnotes` | `app/rtnotes/NotesApp.tsx` | See RTnotes below. `/notes` redirects here (`next.config.ts`) |
 | `/qrmaker` | `app/qrmaker/page.tsx` | See QR Maker below |
+| `/mytable` | `app/mytable/page.tsx` | See MyTable below |
 | `/resume` | `app/(main)/resume/page.tsx` | `lib/resume.ts` reads the content from `resumeData/` |
 | `/contact` | `app/(main)/contact/page.tsx` | |
 | `/openhouse` | `app/openhouse/page.tsx` | See Open House below |
@@ -41,6 +42,12 @@ Each project is a folder in `app/` with its own `layout.tsx`. Only `/resume` and
 | Defaults, presets, saved settings | `settings.ts` (localStorage key `qrgen_state`) |
 | How the code is drawn, PNG/SVG export | `render.ts` (canvas and SVG are separate functions: change both) |
 | Hex parsing, contrast warning | `color.ts` |
+
+### MyTable (`app/mytable/`)
+
+- `schedule.ts`: days and colours, time slots, validation, overlap lanes, the `.txt` format, storage (localStorage key `mytable_classes`).
+- `Timetable.tsx` draws the week on the page and `render.ts` draws it again for the PNG: change both.
+- `ClassForm.tsx`: the add form. `page.tsx`: state, files, class list.
 
 ### RTnotes
 
@@ -66,9 +73,10 @@ Text edits need no code. `meta.json` has the header, skills and languages. Each 
 
 ## Conventions
 
-- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. A project recolours itself by overriding them in a theme class (`.theme-rtnotes`, `.theme-qrmaker`), along with `--bar` and `--bar-ink` for its header. Open House has its own palette.
+- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. A project recolours itself by overriding them in a theme class (`.theme-rtnotes`, `.theme-qrmaker`, `.theme-mytable`), along with `--bar` and `--bar-ink` for its header. Open House has its own palette.
 - `components/ProjectBar.tsx` is the header for a project: Home, title, Contact me. `font-display` (Mitr, Latin and Thai) is for titles.
 - Keep pure logic out of components, in a `.ts` file beside the page or in `lib/`.
+- `lib/download.ts` saves a blob as a file.
 - Import heavy browser libraries on demand, as QR Maker does with `qrcode-generator`.
 - `cacheComponents` is on in `next.config.ts`. Calling `new Date()` while rendering a server component breaks the build, so use a module-level constant, as `components/Footer.tsx` does.
 

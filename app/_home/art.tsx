@@ -109,3 +109,52 @@ export function OpenhouseArt() {
     </svg>
   );
 }
+
+/** A week of classes, with one being slotted into place. */
+export function MyTableArt() {
+  const ink = "#0f172a";
+  const rows = [
+    { day: "MON", color: "#ffc64b", blocks: [[0, 2], [3, 2]] },
+    { day: "TUE", color: "#f254ff", blocks: [[1, 3]] },
+    { day: "WED", color: "#20dc29", blocks: [[0, 1]] },
+    { day: "THU", color: "#ff904b", blocks: [[2, 3]] },
+    { day: "FRI", color: "#bb41fc", blocks: [[0, 2], [4, 1]] },
+  ];
+  return (
+    <svg viewBox="0 0 640 400" aria-hidden="true">
+      <circle cx="340" cy="310" r="250" fill="#2ba9ea" />
+      <g transform="rotate(-4 320 220)">
+        <rect x="70" y="54" width="510" height="390" rx="18" fill="#0b6fa6" />
+        <rect x="56" y="40" width="510" height="390" rx="18" fill={ink} />
+        {[0, 1, 2, 3, 4].map((i) => (
+          <g key={i}>
+            <rect x={151 + i * 80} y="58" width="2" height="350" fill="#334155" />
+            <text x={160 + i * 80} y="80" className="font-display" fontSize="16" fontWeight="500" fill="#94a3b8">{9 + i}:00</text>
+          </g>
+        ))}
+        {rows.map(({ day, color, blocks }, r) => (
+          <g key={day} transform={`translate(0 ${94 + r * 62})`}>
+            <rect x="74" width="70" height="54" rx="8" fill={color} />
+            <text x="109" y="33" textAnchor="middle" className="font-display" fontSize="18" fontWeight="600" fill={ink}>{day}</text>
+            {blocks.map(([start, span]) => (
+              <g key={start} transform={`translate(${155 + start * 80} 0)`}>
+                <rect width={span * 80 - 6} height="54" rx="8" fill={color} />
+                <rect x="12" y="15" width={span * 80 - 40} height="8" rx="4" fill={ink} />
+                <rect x="12" y="32" width={span * 40 - 14} height="7" rx="3.5" fill={ink} opacity=".45" />
+              </g>
+            ))}
+          </g>
+        ))}
+        <rect x="316" y="219" width="232" height="52" rx="8" fill="none" stroke="#64748b" strokeWidth="2" strokeDasharray="7 6" />
+      </g>
+      <g className="moves">
+        <g transform="rotate(5 470 200)">
+          <rect x="352" y="186" width="234" height="54" rx="8" fill="#0b8a14" />
+          <rect x="346" y="178" width="234" height="54" rx="8" fill="#20dc29" />
+          <rect x="360" y="193" width="150" height="8" rx="4" fill={ink} />
+          <rect x="360" y="210" width="90" height="7" rx="3.5" fill={ink} opacity=".45" />
+        </g>
+      </g>
+    </svg>
+  );
+}
