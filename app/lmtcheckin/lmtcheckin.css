@@ -1,0 +1,23 @@
+/* LMT Check-in's own colours. One look in both light and dark mode. */
+.theme-checkin {
+  color-scheme: light;
+  accent-color: #2b3a8f;
+  --bar: #14213d;
+  --bar-ink: #ffffff;
+  --background: #f5f6f4;
+  --foreground: #14213d;
+  --muted: #4e5a70;
+  --border: #d5dae3;
+  --surface: #ffffff;
+  --primary: #2b3a8f;
+  background: var(--background);
+  color: var(--foreground);
+}
+.theme-checkin :focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+
+/* Result cards. Green, yellow and red are only used for scan results. */
+.checkin-ready { background: #ffffff; color: #14213d; }
+.checkin-success { background: #0f7a3d; color: #ffffff; }
+.checkin-warning { background: #ffc53d; color: #14213d; }
+.checkin-error { background: #c22a2a; color: #ffffff; }
+.checkin-waiting { background: #3d4860; color: #ffffff; }

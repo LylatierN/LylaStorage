@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Footer from "@/components/Footer";
-import { CalendarArt, MyTableArt, NotesArt, OpenhouseArt, QRArt } from "./_home/art";
+import { CalendarArt, CheckInArt, MyTableArt, NotesArt, OpenhouseArt, QRArt } from "./_home/art";
 import "./_home/home.css";
 
 // `look` picks the card's colours in home.css.
@@ -39,6 +39,13 @@ const projects = [
     description: "KU's academic calendar for your program, year and campus.",
     look: "calendar",
     Art: CalendarArt,
+  },
+  {
+    slug: "lmtcheckin",
+    title: "LMT Check-in",
+    description: "QR check-in for a student camp. See how it works and try a scan.",
+    look: "checkin",
+    Art: CheckInArt,
   },
 ];
 

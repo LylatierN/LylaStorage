@@ -28,6 +28,9 @@ To publish a new year for everyone (needs Node 22.18 or later), run this, then c
 npm run calendar -- path/to/calendar.pdf
 ```
 
+### LMT Check-in
+A page at `/lmtcheckin` that explains [LMT Check-in](https://lmt-check-in.vercel.app/), a QR check-in website for the LMT camp, with a demo of the scanner. The website itself is a separate project, and only camp staff can sign in.
+
 ### KU Engineering Open House 2025
 Fullscreen slide presentation for the KU Faculty of Engineering Open House 2025. Covers CPE and SKE programs.
 

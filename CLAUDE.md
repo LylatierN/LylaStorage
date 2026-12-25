@@ -27,6 +27,7 @@ Each project is a folder in `app/` with its own `layout.tsx`. Only `/resume` and
 | `/qrmaker` | `app/qrmaker/page.tsx` | See QR Maker below |
 | `/mytable` | `app/mytable/page.tsx` | See MyTable below |
 | `/kucalendar` | `app/kucalendar/CalendarApp.tsx` | See KU Calendar below |
+| `/lmtcheckin` | `app/lmtcheckin/page.tsx` | See LMT Check-in below |
 | `/resume` | `app/(main)/resume/page.tsx` | `lib/resume.ts` reads the content from `resumeData/` |
 | `/contact` | `app/(main)/contact/page.tsx` | |
 | `/openhouse` | `app/openhouse/page.tsx` | See Open House below |
@@ -62,6 +63,10 @@ Shows KU's yearly undergraduate calendar. The years everyone sees are `calendarD
 - `KeyDates.tsx`: Thai term dates for search engines, server-rendered. `page.tsx`: Thai title and description, using the newest year.
 - `Notice.tsx`: the "not an official page" pop-up, once per visit (sessionStorage key `calendar_notice_seen`).
 
+### LMT Check-in (`app/lmtcheckin/`)
+
+Explains https://lmt-check-in.vercel.app, a separate project (`LMTCheckIn`) that needs a staff login. `page.tsx` holds the text, including which steps are `ready` (built) or planned: update it as that project grows. `rules.ts` copies its scan rules and Thai wording with made-up students, and `Demo.tsx` is the phone.
+
 ### RTnotes
 
 UI is in `app/rtnotes/`, editor logic in `lib/notes/`. It is browser-only: `NotesLoader.tsx` turns off server rendering.
@@ -86,7 +91,7 @@ Text edits need no code. `meta.json` has the header, skills and languages. Each 
 
 ## Conventions
 
-- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. A project recolours itself by overriding them in a theme class (`.theme-rtnotes`, `.theme-qrmaker`, `.theme-mytable`, `.theme-calendar`), along with `--bar` and `--bar-ink` for its header. Open House has its own palette.
+- Colours come from the CSS variables in `app/globals.css` (`--background`, `--foreground`, `--muted`, `--border`, `--surface`), used as `text-[var(--muted)]`. Dark mode follows the system through them. A project recolours itself by overriding them in a theme class (`.theme-rtnotes`, `.theme-qrmaker`, `.theme-mytable`, `.theme-calendar`, `.theme-checkin`), along with `--bar` and `--bar-ink` for its header. Open House has its own palette.
 - `components/ProjectBar.tsx` is the header for a project: Home, title, Contact me. `font-display` (Mitr, Latin and Thai) is for titles.
 - Keep pure logic out of components, in a `.ts` file beside the page or in `lib/`.
 - `lib/download.ts` saves a blob as a file.

@@ -189,3 +189,39 @@ export function CalendarArt() {
     </svg>
   );
 }
+
+/** A phone that has just scanned a student's QR code. */
+export function CheckInArt() {
+  const navy = "#14213d";
+  const qr = qrcode(0, "M");
+  qr.addData("https://lyla-storage.vercel.app/lmtcheckin");
+  qr.make();
+  const count = qr.getModuleCount();
+  let path = "";
+  for (let r = 0; r < count; r++) {
+    for (let c = 0; c < count; c++) {
+      if (qr.isDark(r, c)) path += `M${c} ${r}h1v1h-1z`;
+    }
+  }
+  return (
+    <svg viewBox="0 0 640 400" aria-hidden="true">
+      <circle cx="340" cy="310" r="250" fill="#4455bd" />
+      <g transform="rotate(-6 210 220)">
+        <rect x="82" y="92" width="230" height="270" rx="20" fill={navy} />
+        <rect x="70" y="80" width="230" height="270" rx="20" fill="#ffffff" />
+        <path d={path} fill={navy} shapeRendering="crispEdges" transform={`translate(95 104) scale(${180 / count})`} />
+        <text x="185" y="326" textAnchor="middle" className="font-display" fontSize="30" fontWeight="600" fill={navy}>Mali</text>
+      </g>
+      <g className="moves">
+        <g transform="rotate(7 440 220)">
+          <rect x="342" y="36" width="220" height="400" rx="32" fill={navy} />
+          <path d="M412 92v-14a10 10 0 0 1 10-10h14M468 68h14a10 10 0 0 1 10 10v14M492 124v14a10 10 0 0 1-10 10h-14M436 148h-14a10 10 0 0 1-10-10v-14" fill="none" stroke="#ffffff" strokeWidth="6" strokeLinecap="round" />
+          <rect x="352" y="176" width="200" height="250" fill="#0f7a3d" />
+          <circle cx="452" cy="238" r="38" fill="#ffffff" />
+          <path d="m434 239 13 13 24-27" fill="none" stroke="#0f7a3d" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+          <text x="452" y="318" textAnchor="middle" className="font-display" fontSize="28" fontWeight="600" fill="#ffffff">เช็กอินสำเร็จ</text>
+        </g>
+      </g>
+    </svg>
+  );
+}
